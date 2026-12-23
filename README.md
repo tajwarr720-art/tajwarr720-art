@@ -1,4 +1,4 @@
-# Hi, I'm a Computer Science Student 👋
+# Hi, I am Tajwar Ahmed 👋
 
 I'm a second-year Computer Science student at Montclair State University with interests in software development, artificial intelligence, networking, and cybersecurity.
 
