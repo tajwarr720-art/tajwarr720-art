@@ -15,4 +15,7 @@ I have experience in IT support, technical troubleshooting, and programming with
 - **[Space Shooter](https://github.com/tajwarr720-art/space-shooter)** – A 2D arcade game built with Java and Greenfoot, featuring enemy waves, boss battles, and an upgrade system.
 - **[Pieces of Me](https://github.com/tajwarr720-art/Pieces-of-Me)** – An interactive game exploring personal memories through three different worlds.
 
+### 📫 Connect With Me
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/tajwar-ahmed77/)
+
 
